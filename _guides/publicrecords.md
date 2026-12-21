@@ -1,9 +1,9 @@
 ---
 title: "Public Records"
-updated: "2026-03-02"
+updated: "2026-12-21"
 category: "Personal"
 video_file: "/assets/video/quick_secure/can_i_secure_publicrecords.mp4"
-links: {"California DROP Platform":"https://privacy.ca.gov/drop/","Google Results About You":"https://myactivity.google.com/results-about-you","DeleteMe":"https://joindeleteme.com","Incogni":"https://incogni.com","Optery":"https://www.optery.com"}
+links: {"California DROP Platform":"https://privacy.ca.gov/drop/","Google Results About You":"https://myactivity.google.com/results-about-you","f*ck_data_brokers":"https://databrokers.dev/","DeleteMe":"https://joindeleteme.com","Incogni":"https://incogni.com","Optery":"https://www.optery.com"}
 ---
 
 Anyone who has been on the internet — or simply alive — for at least 20 years likely has publicly accessible records about themselves online. This is not something you opted into; it is the byproduct of having a digital life. Data brokers scrape public records, social media profiles, purchase histories, and other sources to build detailed profiles that anyone can search for a small fee or sometimes for free.
@@ -63,6 +63,12 @@ Even if you do not live in California, many data brokers are registered there an
 ### State Privacy Laws
 
 Beyond California, 18 or more US states now have consumer privacy laws that require businesses (including data brokers) to honor opt-out and deletion requests. If you live in states like Colorado, Connecticut, Virginia, Texas, Oregon, or Montana, check your state's privacy resources for additional rights.
+
+### Free, Local Request Automation
+
+If you want help sending requests without paying for a monitoring service, [f*ck_data_brokers](https://databrokers.dev/) is a free, MIT-licensed Python tool that runs on your own computer. It builds a broker list from public and reviewed sources, writes deletion and opt-out requests for your jurisdiction, sends them through your own mailbox or prepares them for manual sending, reads replies, and drafts reminders. Its [source code is public on GitHub](https://github.com/gary23w/f-ck_data_brokers).
+
+This is request automation, not exposure monitoring. It does not search people-finder sites for your records or prove that a broker completed a deletion. Review every request before sending it and keep checking important sites yourself.
 
 ## Automated Data Removal Services
 
